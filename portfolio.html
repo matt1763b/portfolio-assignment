@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Matthew Brenneman</title>
+  <meta name="description" content="Portfolio projects by Matthew Brenneman: Larder, KinLedger and the Contoso Business Report.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="index.html">Matthew Brenneman</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">About</a></li>
+          <li class="has-menu">
+            <a href="portfolio.html" aria-current="page">Portfolio</a>
+            <ul class="menu">
+              <li><a href="#larder">Larder</a></li>
+              <li><a href="#kinledger">KinLedger</a></li>
+              <li><a href="#contoso">Contoso Business Report</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 class="visually-hidden">Portfolio</h1>
+
+    <article class="card project" id="larder">
+      <h2>Larder</h2>
+      <p class="subtitle">Home kitchen management &amp; meal planning web app</p>
+
+      <div class="block strip">
+        <div class="strip-head">
+          <h3>Screenshots &amp; data model</h3>
+          <div class="strip-nav" hidden>
+            <button type="button" class="strip-btn" data-dir="-1" aria-label="Previous screenshots">&#8249;</button>
+            <button type="button" class="strip-btn" data-dir="1" aria-label="Next screenshots">&#8250;</button>
+          </div>
+        </div>
+        <div class="shots" tabindex="0" role="region" aria-label="Larder screenshots and data model">
+          <figure>
+            <a href="images/larder/screenshot-1.png" target="_blank" rel="noopener"><img src="images/larder/screenshot-1.png" width="1920" height="1080" loading="lazy" alt="Larder weekly meal plan with shopping list and budget"></a>
+            <figcaption>Meal plan and shopping list</figcaption>
+          </figure>
+          <figure>
+            <a href="images/larder/screenshot-2.png" target="_blank" rel="noopener"><img src="images/larder/screenshot-2.png" width="1920" height="1080" loading="lazy" alt="Larder pantry page with recipes matched to food on hand"></a>
+            <figcaption>Pantry</figcaption>
+          </figure>
+          <figure>
+            <a href="images/larder/screenshot-3.png" target="_blank" rel="noopener"><img src="images/larder/screenshot-3.png" width="1920" height="1080" loading="lazy" alt="Larder recipe page showing ingredients checked against the pantry, nutrition and cost"></a>
+            <figcaption>Recipe ingredients and nutrition</figcaption>
+          </figure>
+          <figure>
+            <a href="images/larder/data-model.png" target="_blank" rel="noopener"><img src="images/larder/data-model.png" width="5874" height="4904" loading="lazy" alt="Larder data model: MariaDB tables grouped by area, plus Redis key patterns"></a>
+            <figcaption>Data model: MariaDB schema and Redis keys (click to open full size)</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Overview</h3>
+        <p>Larder is a web app for managing a home kitchen. It tracks the food you have on hand, store listings and prices for that food, and recipes using those items, with a focus on recommending meals from what is already in the pantry. It also tracks consumption, cost, calories, and nutrients, and lets users create and share recipes.</p>
+      </div>
+
+      <div class="skills">
+        <h3>Skills shown</h3>
+        <p>This project shows my work in database design and full-stack development in a Linux environment. I designed a normalized MariaDB database for recipes, inventory, pricing, and nutrition, along with user accounts and permissions, and used Redis for sessions and caching. The back end uses Go and Gin behind Nginx on Debian, and the front end uses Vue and Tailwind CSS.</p>
+        <ul class="tech-list small" aria-label="Technologies used">
+          <li class="tech" tabindex="0" data-name="Go"><img src="images/icons/go.svg" alt="Go"></li>
+          <li class="tech" tabindex="0" data-name="Gin"><img src="images/icons/gin.svg" alt="Gin"></li>
+          <li class="tech" tabindex="0" data-name="Vue.js"><img src="images/icons/vue.svg" alt="Vue.js"></li>
+          <li class="tech" tabindex="0" data-name="Tailwind CSS"><img src="images/icons/tailwind.svg" alt="Tailwind CSS"></li>
+          <li class="tech" tabindex="0" data-name="MariaDB"><img src="images/icons/mariadb.svg" alt="MariaDB"></li>
+          <li class="tech" tabindex="0" data-name="Redis"><img src="images/icons/redis.svg" alt="Redis"></li>
+          <li class="tech" tabindex="0" data-name="Nginx"><img src="images/icons/nginx.svg" alt="Nginx"></li>
+          <li class="tech" tabindex="0" data-name="Debian"><img src="images/icons/debian.svg" alt="Debian"></li>
+          <li class="tech" tabindex="0" data-name="Linux"><img src="images/icons/linux.svg" alt="Linux"></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card project" id="kinledger">
+      <h2>KinLedger</h2>
+      <p class="subtitle">Genealogy &amp; non-genealogical tracking web app</p>
+
+      <div class="block strip">
+        <div class="strip-head">
+          <h3>Screenshots &amp; data model</h3>
+          <div class="strip-nav" hidden>
+            <button type="button" class="strip-btn" data-dir="-1" aria-label="Previous screenshots">&#8249;</button>
+            <button type="button" class="strip-btn" data-dir="1" aria-label="Next screenshots">&#8250;</button>
+          </div>
+        </div>
+        <div class="shots" tabindex="0" role="region" aria-label="KinLedger screenshots and data model">
+          <figure>
+            <a href="images/kinledger/screenshot-1.png" target="_blank" rel="noopener"><img src="images/kinledger/screenshot-1.png" width="1920" height="1080" loading="lazy" alt="KinLedger dashboard with conflicting claims to review and recent activity"></a>
+            <figcaption>Dashboard</figcaption>
+          </figure>
+          <figure>
+            <a href="images/kinledger/screenshot-2.png" target="_blank" rel="noopener"><img src="images/kinledger/screenshot-2.png" width="1920" height="1080" loading="lazy" alt="KinLedger relationship map linking people and organizations"></a>
+            <figcaption>Relationship map</figcaption>
+          </figure>
+          <figure>
+            <a href="images/kinledger/screenshot-3.png" target="_blank" rel="noopener"><img src="images/kinledger/screenshot-3.png" width="1920" height="1080" loading="lazy" alt="KinLedger sources list with user, online and archived sources"></a>
+            <figcaption>Sources</figcaption>
+          </figure>
+          <figure>
+            <a href="images/kinledger/data-model.png" target="_blank" rel="noopener"><img src="images/kinledger/data-model.png" width="4478" height="3460" loading="lazy" alt="KinLedger data model: people, organizations, claim tables and sources"></a>
+            <figcaption>Data model: SQL Server schema (click to open full size)</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Overview</h3>
+        <p>KinLedger is a genealogy web app that also tracks people's connections to organizations, such as schools and employers. Instead of storing facts directly on a person or organization, every event, attribute, and relationship is recorded as a claim backed by sources, so conflicting records can be reviewed side by side.</p>
+      </div>
+
+      <div class="skills">
+        <h3>Skills shown</h3>
+        <p>This project shows my work in relational data modeling and web development in the Microsoft stack. I designed a flexible SQL Server database where every fact is stored as a claim tied to its sources, and built the site on ASP.NET with C#, using Bootstrap for styling.</p>
+        <ul class="tech-list small" aria-label="Technologies used">
+          <li class="tech" tabindex="0" data-name="C#"><img src="images/icons/csharp.svg" alt="C#"></li>
+          <li class="tech" tabindex="0" data-name="ASP.NET"><img src="images/icons/dot-net.svg" alt="ASP.NET"></li>
+          <li class="tech" tabindex="0" data-name="Bootstrap"><img src="images/icons/bootstrap.svg" alt="Bootstrap"></li>
+          <li class="tech" tabindex="0" data-name="Microsoft SQL Server"><img src="images/icons/sqlserver.svg" alt="Microsoft SQL Server"></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card project" id="contoso">
+      <h2>Contoso Business Report</h2>
+      <p class="subtitle">Power BI profitability report</p>
+
+      <div class="block strip">
+        <div class="strip-head">
+          <h3>Screenshots</h3>
+          <div class="strip-nav" hidden>
+            <button type="button" class="strip-btn" data-dir="-1" aria-label="Previous screenshots">&#8249;</button>
+            <button type="button" class="strip-btn" data-dir="1" aria-label="Next screenshots">&#8250;</button>
+          </div>
+        </div>
+        <div class="shots" tabindex="0" role="region" aria-label="Contoso Business Report screenshots">
+          <figure>
+            <a href="images/contoso/1-overview.png" target="_blank" rel="noopener"><img src="images/contoso/1-overview.png" width="1444" height="807" loading="lazy" alt="Overview page: revenue, profit and margin cards, monthly trend and profit waterfall"></a>
+            <figcaption>Overview</figcaption>
+          </figure>
+          <figure>
+            <a href="images/contoso/2-profit-and-loss.png" target="_blank" rel="noopener"><img src="images/contoso/2-profit-and-loss.png" width="1444" height="807" loading="lazy" alt="Profit and loss page: income statement against budget, forecast and prior year"></a>
+            <figcaption>Profit &amp; Loss</figcaption>
+          </figure>
+          <figure>
+            <a href="images/contoso/3-stores.png" target="_blank" rel="noopener"><img src="images/contoso/3-stores.png" width="1444" height="807" loading="lazy" alt="Stores page: profit per store, loss-making stores and a store league table"></a>
+            <figcaption>Stores</figcaption>
+          </figure>
+          <figure>
+            <a href="images/contoso/4-product-categories.png" target="_blank" rel="noopener"><img src="images/contoso/4-product-categories.png" width="1444" height="807" loading="lazy" alt="Product categories page: net profit by category, margin heatmap and brand breakdown"></a>
+            <figcaption>Product Categories</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Overview</h3>
+        <p>This Power BI report examines the profitability of the Contoso retail business as a whole, along with its individual stores and product categories. It compares actual results against budget and forecast, and lets you drill into any single store.</p>
+      </div>
+
+      <div class="skills">
+        <h3>Skills shown</h3>
+        <p>This project shows my work in data analysis and business reporting. I wrote SQL views to prepare the data for reporting, built a Power BI data model on top of them, and wrote DAX measures for margins, year-over-year change, and variance to budget.</p>
+        <ul class="tech-list small" aria-label="Technologies used">
+          <li class="tech" tabindex="0" data-name="Microsoft SQL Server"><img src="images/icons/sqlserver.svg" alt="Microsoft SQL Server"></li>
+          <li class="tech" tabindex="0" data-name="Power BI"><img src="images/icons/powerbi.svg" alt="Power BI"></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; 2026 Matthew Brenneman</span>
+      <ul>
+        <li>Tavistock, Ontario</li>
+        <li><a href="mailto:mattbrenneman15@gmail.com">mattbrenneman15@gmail.com</a></li>
+        <li><a href="tel:+15192751614">519-275-1614</a></li>
+        <li><a href="https://www.linkedin.com/in/matthew-brenneman-8717773" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
